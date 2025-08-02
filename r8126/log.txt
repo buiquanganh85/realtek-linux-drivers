@@ -1,0 +1,77 @@
+-------------------------------
+Fri Jul 18 03:18:26 PM CEST 2025
+make -C src/ clean
+make[1]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C /lib/modules/6.14.0-24-generic/build M=/home/buiquanganh85/setups/r8126-10.016.00/src clean
+make[2]: Entering directory '/usr/src/linux-headers-6.14.0-24-generic'
+make[3]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make[3]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make[2]: Leaving directory '/usr/src/linux-headers-6.14.0-24-generic'
+make[1]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C src/ modules
+make[1]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C /lib/modules/6.14.0-24-generic/build M=/home/buiquanganh85/setups/r8126-10.016.00/src modules
+make[2]: Entering directory '/usr/src/linux-headers-6.14.0-24-generic'
+make[3]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+  CC [M]  r8126_n.o
+  CC [M]  rtl_eeprom.o
+  CC [M]  rtltool.o
+  LD [M]  r8126.o
+  MODPOST Module.symvers
+  CC [M]  r8126.mod.o
+  CC [M]  .module-common.o
+  LD [M]  r8126.ko
+  BTF [M] r8126.ko
+make[3]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make[2]: Leaving directory '/usr/src/linux-headers-6.14.0-24-generic'
+make[1]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C src/ install
+make[1]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C /lib/modules/6.14.0-24-generic/build M=/home/buiquanganh85/setups/r8126-10.016.00/src INSTALL_MOD_DIR=kernel/drivers/net/ethernet/realtek modules_install
+make[2]: Entering directory '/usr/src/linux-headers-6.14.0-24-generic'
+make[3]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+  INSTALL /lib/modules/6.14.0-24-generic/kernel/drivers/net/ethernet/realtek/r8126.ko
+  SIGN    /lib/modules/6.14.0-24-generic/kernel/drivers/net/ethernet/realtek/r8126.ko
+  DEPMOD  /lib/modules/6.14.0-24-generic
+make[3]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make[2]: Leaving directory '/usr/src/linux-headers-6.14.0-24-generic'
+make[1]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+-------------------------------
+Sat Aug  2 06:32:23 PM CEST 2025
+make -C src/ clean
+make[1]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C /lib/modules/6.14.0-27-generic/build M=/home/buiquanganh85/setups/r8126-10.016.00/src clean
+make[2]: Entering directory '/usr/src/linux-headers-6.14.0-27-generic'
+make[3]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+  CLEAN   Module.symvers
+make[3]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make[2]: Leaving directory '/usr/src/linux-headers-6.14.0-27-generic'
+make[1]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C src/ modules
+make[1]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C /lib/modules/6.14.0-27-generic/build M=/home/buiquanganh85/setups/r8126-10.016.00/src modules
+make[2]: Entering directory '/usr/src/linux-headers-6.14.0-27-generic'
+make[3]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+  CC [M]  r8126_n.o
+  CC [M]  rtl_eeprom.o
+  CC [M]  rtltool.o
+  LD [M]  r8126.o
+  MODPOST Module.symvers
+  CC [M]  r8126.mod.o
+  CC [M]  .module-common.o
+  LD [M]  r8126.ko
+  BTF [M] r8126.ko
+make[3]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make[2]: Leaving directory '/usr/src/linux-headers-6.14.0-27-generic'
+make[1]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C src/ install
+make[1]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make -C /lib/modules/6.14.0-27-generic/build M=/home/buiquanganh85/setups/r8126-10.016.00/src INSTALL_MOD_DIR=kernel/drivers/net/ethernet/realtek modules_install
+make[2]: Entering directory '/usr/src/linux-headers-6.14.0-27-generic'
+make[3]: Entering directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+  INSTALL /lib/modules/6.14.0-27-generic/kernel/drivers/net/ethernet/realtek/r8126.ko
+  SIGN    /lib/modules/6.14.0-27-generic/kernel/drivers/net/ethernet/realtek/r8126.ko
+  DEPMOD  /lib/modules/6.14.0-27-generic
+make[3]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
+make[2]: Leaving directory '/usr/src/linux-headers-6.14.0-27-generic'
+make[1]: Leaving directory '/home/buiquanganh85/setups/r8126-10.016.00/src'
